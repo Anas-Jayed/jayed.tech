@@ -106,3 +106,5 @@ npm run dev
 * `public/twin.html`, `public/js/twin-engine.js`, `public/js/twin-lab.js`, `public/js/twin.js` — Jumeau numérique **Chrono-Balise HMSA-01** et HUD par fiche.
 * `public/js/decay.js` — Dégradation progressive et mini-jeu de récupération mémoire (`Casse-site`).
 * `public/js/curator.js` — Compagnon interactif **M.E.M.O.-46** (Clippy).
+
+Licensed under the MIT License
